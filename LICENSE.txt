@@ -1,0 +1,28 @@
+DIGITRUST BOT — COMMERCIAL LICENSE
+
+Copyright (c) 2026 — All Rights Reserved
+
+By purchasing this software, the buyer is granted a NON-EXCLUSIVE,
+NON-TRANSFERABLE license to:
+
+✅ ALLOWED:
+- Deploy this bot for personal or business use
+- Modify the source code for own use
+- Rebrand the bot with own name and design
+- Generate revenue from selling digital products through this bot
+
+❌ NOT ALLOWED:
+- Resell, redistribute, or sublicense the source code
+- Share the source code publicly (GitHub public repos, forums, etc.)
+- Claim authorship of the original code
+- Use for illegal activities
+
+LIMITS:
+- Each license = 1 deployment for 1 business
+- Additional deployments require additional licenses
+- Support for installation: 30 days after purchase (if included)
+
+DISCLAIMER:
+This software is provided "AS IS", without warranty of any kind.
+The seller is not responsible for losses, damages, or legal issues
+arising from the use of this bot.
